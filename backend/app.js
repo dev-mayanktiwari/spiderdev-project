@@ -7,10 +7,10 @@ import Link from "./models/Link.js";
 
 const app = express();
 const corsOptions = {
-  origin: ["http://localhost:3000", "https://spiderdev-project.vercel.app/"],
+  origin: ["http://localhost:5173", "https://spiderdev-project.vercel.app"],
 };
 
-app.use(cors(corsOptions)); // the React app runs on its own origin
+app.use(cors(corsOptions));
 app.use(express.json());
 
 app.use("/api/auth", authRoutes);
